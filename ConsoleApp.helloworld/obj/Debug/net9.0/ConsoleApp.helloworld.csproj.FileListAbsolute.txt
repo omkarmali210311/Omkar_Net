@@ -1,0 +1,14 @@
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\bin\Debug\net9.0\ConsoleApp.helloworld.exe
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\bin\Debug\net9.0\ConsoleApp.helloworld.deps.json
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\bin\Debug\net9.0\ConsoleApp.helloworld.runtimeconfig.json
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\bin\Debug\net9.0\ConsoleApp.helloworld.dll
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\bin\Debug\net9.0\ConsoleApp.helloworld.pdb
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.AssemblyInfoInputs.cache
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.AssemblyInfo.cs
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.csproj.CoreCompileInputs.cache
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.dll
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\refint\ConsoleApp.helloworld.dll
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.pdb
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ConsoleApp.helloworld.genruntimeconfig.cache
+c:\Users\ADMIN\Omkar_Net\ConsoleApp.helloworld\obj\Debug\net9.0\ref\ConsoleApp.helloworld.dll

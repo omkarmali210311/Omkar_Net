@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C#: ConsoleApp.helloworld",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}\\ConsoleApp.helloworld\\ConsoleApp.helloworld.csproj",
+            "launchConfigurationId": "TargetFramework=;ConsoleApp.helloworld"
+        },
+        {
+            "name": "C#: Launch Startup Project",
+            "type": "dotnet",
+            "request": "launch"
+        }
+    ]
+}
